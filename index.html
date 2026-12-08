@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3e7"><title>Under the Floe · Hudson Bay</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true">❄</span> Floe Station</div><span>HUDSON BAY <b>✦</b> SPRING FIELD SEASON</span></header>
+<main><div class="intro"><div class="eyebrow">FIELD STATION / HUDSON BAY</div><h1>Under the Floe</h1><p>Your ice garden grows on the underside of the bay.</p></div>
+<div class="layout"><section class="field"><div class="bar"><strong id="day"></strong><span id="weather"></span></div><div class="scene"><canvas id="land" width="480" height="250" aria-label="Pixel art of the field cabin and two flagged plots on Hudson Bay"></canvas><div class="pins"><button data-plot="0">A · Windward</button><button data-plot="1">B · Snowdrift</button></div></div>
+<div class="fieldbody"><div class="eyebrow" id="plotLabel"></div><h2 id="plot"></h2><p id="conditions"></p><div class="actions"><button class="primary" id="camera">Lower camera ↓</button><button id="tend">Brush snow</button></div><p id="feedback" aria-live="polite"></p></div></section>
+<aside><div class="notebook"><div class="eyebrow">STATION LOG</div><h2>Field journal</h2><div class="rule"></div><div id="request"></div><div class="rule"></div><h3>Photo record <span id="count"></span></h3><div id="photos"></div></div><div class="night"><span id="tomorrow"></span><button id="rest">End day →</button></div></aside></div>
+<footer><span>Floe Station <b>✦</b> Hudson Bay</span><button id="notes">Field notes</button></footer></main>
+<dialog id="modal"><div id="inside"></div><form method="dialog"><button class="primary" id="close">Back to the ice</button></form></dialog>
+<script src="art.js"></script><script src="game.js"></script></body></html>
